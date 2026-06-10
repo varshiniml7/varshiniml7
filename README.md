@@ -68,19 +68,6 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=varshiniml7&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=varshiniml7&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=varshiniml7&theme=tokyonight&hide_border=true" />
-</div>
-
----
-
 ### 🏆 Achievements
 
 - 🎖️ Google Student Developer Ambassador — organised technical workshops and webinars on Google developer tools
